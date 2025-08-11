@@ -1,0 +1,39 @@
+C51 COMPILER V9.59.0.0   TIME                                                              04/09/2024 21:07:37 PAGE 1   
+
+
+C51 COMPILER V9.59.0.0, COMPILATION OF MODULE TIME
+OBJECT MODULE PLACED IN .\Objects\time.obj
+COMPILER INVOKED BY: D:\Keil_v5\C51\BIN\C51.EXE time.c OPTIMIZE(8,SPEED) BROWSE INCDIR(D:\Keil_v5\C51\INC\STC) DEBUG OBJ
+                    -ECTEXTEND PRINT(.\Listings\time.lst) TABS(2) OBJECT(.\Objects\time.obj)
+
+line level    source
+
+   1          #include"STC15F2K60S2.H"
+   2          
+   3          
+   4          
+   5          void Timer0Init(void)   //5毫秒@12.000MHz
+   6          {
+   7   1        AUXR |= 0x80;   //定时器时钟1T模式
+   8   1        TMOD &= 0xF0;   //设置定时器模式
+   9   1        TL0 = 0xA0;   //设置定时初始值
+  10   1        TH0 = 0x15;   //设置定时初始值
+  11   1        TF0 = 0;    //清除TF0标志
+  12   1        TR0 = 1;    //定时器0开始计时
+  13   1        ET0=1;
+  14   1        EA=1;
+  15   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     21    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)

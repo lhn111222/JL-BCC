@@ -1,0 +1,65 @@
+C51 COMPILER V9.59.0.0   HC573                                                             04/09/2024 22:27:05 PAGE 1   
+
+
+C51 COMPILER V9.59.0.0, COMPILATION OF MODULE HC573
+OBJECT MODULE PLACED IN .\Objects\HC573.obj
+COMPILER INVOKED BY: D:\Keil_v5\C51\BIN\C51.EXE HC573.c OPTIMIZE(8,SPEED) BROWSE INCDIR(D:\Keil_v5\C51\INC\STC) DEBUG OB
+                    -JECTEXTEND PRINT(.\Listings\HC573.lst) TABS(2) OBJECT(.\Objects\HC573.obj)
+
+line level    source
+
+   1          #include"STC15F2K60S2.H"
+   2          #include"HC573.h"
+   3          
+   4          void HC_138(unsigned char t)
+   5          {
+   6   1        switch(t)
+   7   1        {
+   8   2            case 4: 
+   9   2              P25=0;
+  10   2              P26=0;
+  11   2              P27=1;
+  12   2            break;
+  13   2            
+  14   2            case 5: 
+  15   2              P25=1;
+  16   2              P26=0;
+  17   2              P27=1;
+  18   2            break;
+  19   2            
+  20   2            case 6: 
+  21   2              P25=0;
+  22   2              P26=1;
+  23   2              P27=1;
+  24   2            break;
+  25   2            
+  26   2            case 7: 
+  27   2              P25=1;
+  28   2              P26=1;
+  29   2              P27=1;
+  30   2            break;
+  31   2            case 8: 
+  32   2              P25=0;
+  33   2              P26=0;
+  34   2              P27=0;
+  35   2            break;
+  36   2        }
+  37   1      
+  38   1      
+  39   1      
+  40   1      
+  41   1      }
+
+
+MODULE INFORMATION:   STATIC OVERLAYABLE
+   CODE SIZE        =     47    ----
+   CONSTANT SIZE    =   ----    ----
+   XDATA SIZE       =   ----    ----
+   PDATA SIZE       =   ----    ----
+   DATA SIZE        =   ----    ----
+   IDATA SIZE       =   ----    ----
+   BIT SIZE         =   ----    ----
+END OF MODULE INFORMATION.
+
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)
